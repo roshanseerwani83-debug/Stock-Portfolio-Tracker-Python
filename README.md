@@ -35,3 +35,13 @@ This project is a Python-based Stock Portfolio Tracker that allows users to ente
 ## Author
 
 Roshan Seerwani
+
+## Screenshots
+
+### Test Case 1 - Multiple Stock Investments
+
+![Test Case 1](portfolio_test_case_1.png.png)
+
+### Test Case 2 - Invalid Stock Handling
+
+![Test Case 2](portfolio_test_case_2.png.png)
